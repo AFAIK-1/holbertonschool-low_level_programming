@@ -21,7 +21,7 @@ void print_dog(struct dog *d)
 		printf("Age: (nil)\n");
 
 	if (d->owner != NULL)
-		printf("Name: %s\n", d->owner);
+		printf("Owner: %s\n", d->owner);
 	else
 		printf("Owner: (nil)\n");
 }
