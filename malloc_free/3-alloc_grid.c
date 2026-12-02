@@ -24,10 +24,18 @@ int **alloc_grid(int width, int height)
 
 	for (h = 0; h < height; h++)
 	{
-		grid[h] = malloc(width * sizeof(int *));
+		grid[h] = malloc(width * sizeof(int));
 
 		if (grid[h] == NULL)
+		{
+			while (h > 0)
+			{
+				h--;
+				free(grid[h]);
+			}
+			free(grid);
 			return (NULL);
+		}
 
 		for (w = 0; w < width; w++)
 			grid[h][w] = 0;
