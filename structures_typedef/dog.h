@@ -1,5 +1,8 @@
 #ifndef DOG_H
 #define DOG_H
+
+#include <stdio.h>
+#include <stdlib.h>
 /**
  * struct dog - structure describing a dog's basic info
  * @name: dog's name
