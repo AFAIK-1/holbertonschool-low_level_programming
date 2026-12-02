@@ -13,4 +13,6 @@ struct dog
 	char *owner;
 };
 
+void init_dog(sruct dog *d, char *name, float age, char *name);
+
 #endif
