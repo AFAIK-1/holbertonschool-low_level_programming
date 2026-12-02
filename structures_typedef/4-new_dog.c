@@ -5,6 +5,8 @@
  * @name: name of new doggo
  * @age: age of new doggo
  * @owner: age of doggo's owner
+ *
+ * Return: doggo
  */
 dog_t *new_dog(char *name, float age, char *owner)
 {
