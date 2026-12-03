@@ -12,7 +12,10 @@ void print_numbers(const char *separator, const unsigned int n, ...)
 	unsigned int i;
 	va_list args;
 
-	if (separator == NULL || n == 0)
+	if (separator == NULL)
+		separator = "";
+
+	if (n == 0)
 		return;
 
 	va_start(args, n);
@@ -22,6 +25,6 @@ void print_numbers(const char *separator, const unsigned int n, ...)
 		if (i == (n - 1))
 			printf("%d\n", va_arg(args, int));
 		else
-			printf("%d%s", va_arg(args,int), separator);
+			printf("%d%s", va_arg(args, int), separator);
 	}
 }
