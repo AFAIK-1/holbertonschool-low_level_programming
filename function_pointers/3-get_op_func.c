@@ -20,9 +20,9 @@ int (*get_op_func(char *s))(int, int)
 
 	i = 0;
 
-	while (s != ops[i].s)
+	while (s != ops[i].op)
 	{
-		if (ops[i].s == s)
+		if (ops[i].op == s)
 			return (ops[i].f);
 
 		i++;

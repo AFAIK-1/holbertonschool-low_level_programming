@@ -13,6 +13,7 @@ int op_add(int a, int b)
 
 	sum = 0;
 	sum = a + b;
+	return (sum);
 }
 
 /**
@@ -28,6 +29,7 @@ int op_sub(int a, int b)
 
 	diff = 0;
 	diff = a - b;
+	return (diff);
 }
 
 /**
@@ -43,6 +45,7 @@ int op_mul(int a, int b)
 
 	prod = 0;
 	prod = a * b;
+	return (prod);
 }
 
 /**
@@ -58,6 +61,7 @@ int op_div(int a, int b)
 
 	quo = 0;
 	quo = a / b;
+	return (quo);
 }
 
 /**
@@ -73,4 +77,5 @@ int op_mod(int a, int b)
 
 	rem = 0;
 	rem = a % b;
+	return (rem);
 }
