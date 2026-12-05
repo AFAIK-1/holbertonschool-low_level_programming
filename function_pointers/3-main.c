@@ -15,7 +15,7 @@ int main(int argc, char *argv[])
 	a = 0;
 	b = 0;
 
-	if (argc == 4)
+	if (argc != 4)
 		return (-1);
 
 	a = atoi(argv[1]);
@@ -26,7 +26,8 @@ int main(int argc, char *argv[])
 	if (op == NULL)
 		return (-1);
 
-	if ((argv[2] == "/" || argv[2] == "%") && (a == 0 || b == 0))
+	if ((strcmp(argv[2], "/") == 0) ||
+	(strcmp(argv[2], "%") == 0) && b == 0)
 		result = 0;
 	else
 		result = op(a, b);
