@@ -14,7 +14,6 @@ int main(int argc, char *argv[])
 
 	a = 0;
 	b = 0;
-	result = 0;
 
 	if (argc != 4)
 	{
@@ -39,6 +38,6 @@ int main(int argc, char *argv[])
 		exit(100);
 	}
 
-	printf("%d\n", f(a, b);
+	printf("%d\n", f(a, b));
 	return (0);
 }
