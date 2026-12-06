@@ -4,7 +4,7 @@
  * *get_op_func - selects the correct function for arithmetic op
  * @s: char to check
  *
- * Return: pointer to a function
+ * Return: pointer to a function, NULL if no match
  */
 int (*get_op_func(char *s))(int, int)
 {
@@ -19,7 +19,7 @@ int (*get_op_func(char *s))(int, int)
 	int i;
 
 	i = 0;
-	while (s != ops[i].op && (*(ops[i].op) != *s || s[1] != '\0'))
+	while (ops[i].op != NULL && (*(ops[i].op) != *s || s[1] != '\0'))
 		i++;
 
 	return (ops[i].f);
