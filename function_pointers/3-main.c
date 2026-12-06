@@ -32,5 +32,6 @@ int main(int argc, char *argv[])
 	else
 		result = op(a, b);
 
+	printf("%i\n", result);
 	return (0);
 }
