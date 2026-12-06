@@ -9,11 +9,7 @@
  */
 int op_add(int a, int b)
 {
-	int sum;
-
-	sum = 0;
-	sum = a + b;
-	return (sum);
+	return (a + b);
 }
 
 /**
@@ -25,11 +21,7 @@ int op_add(int a, int b)
  */
 int op_sub(int a, int b)
 {
-	int diff;
-
-	diff = 0;
-	diff = a - b;
-	return (diff);
+	return (a - b);
 }
 
 /**
@@ -41,11 +33,7 @@ int op_sub(int a, int b)
  */
 int op_mul(int a, int b)
 {
-	int prod;
-
-	prod = 0;
-	prod = a * b;
-	return (prod);
+	return (a * b);
 }
 
 /**
@@ -53,15 +41,11 @@ int op_mul(int a, int b)
  * @a: dividend
  * @b: divisor
  *
- * Return: int quotiend
+ * Return: int quotient
  */
 int op_div(int a, int b)
 {
-	int quo;
-
-	quo = 0;
-	quo = a / b;
-	return (quo);
+	return (a / b);
 }
 
 /**
@@ -73,9 +57,5 @@ int op_div(int a, int b)
  */
 int op_mod(int a, int b)
 {
-	int rem;
-
-	rem = 0;
-	rem = a % b;
-	return (rem);
+	return (a % b);
 }

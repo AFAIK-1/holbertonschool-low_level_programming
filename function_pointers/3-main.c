@@ -9,29 +9,36 @@
  */
 int main(int argc, char *argv[])
 {
-	int a, b, result;
-	int (*op)(int, int);
+	int a, b;
+	int (*f)(int, int);
 
 	a = 0;
 	b = 0;
 	result = 0;
 
 	if (argc != 4)
-		return (-1);
+	{
+		printf("Error\n");
+		exit(98);
+	}
+
+	f = get_op_func(argv[2]);
+
+	if (f == NULL)
+	{
+		printf("Error\n");
+		exit(99);
+	}
 
 	a = atoi(argv[1]);
 	b = atoi(argv[3]);
 
-	op = get_op_func(argv[2]);
+	if ((*argv[2] == '/' || *argv[2] == '%') && b == 0)
+	{
+		printf("Error\n");
+		exit(100);
+	}
 
-	if (op == NULL)
-		return (-1);
-
-	if ((strcmp(argv[2], "/") == 0 || strcmp(argv[2], "%") == 0) && b == 0)
-		result = 0;
-	else
-		result = op(a, b);
-
-	printf("%i\n", result);
+	printf("%d\n", f(a, b);
 	return (0);
 }

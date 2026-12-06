@@ -19,14 +19,8 @@ int (*get_op_func(char *s))(int, int)
 	int i;
 
 	i = 0;
-
-	while (s != ops[i].op)
-	{
-		if (ops[i].op == s)
-			return (ops[i].f);
-
+	while (s != ops[i].op && (*(ops[i].op) != *s || s[1] != '\0'))
 		i++;
-	}
 
-	return (NULL);
+	return (ops[i].f);
 }
