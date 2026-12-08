@@ -16,7 +16,7 @@ int *array_range(int min, int max)
 	if (min > max)
 		return (NULL);
 
-	range = malloc((min - max + 1) * sizeof(int));
+	range = malloc((max - min + 1) * sizeof(int));
 
 	if (range == NULL)
 		return (NULL);
