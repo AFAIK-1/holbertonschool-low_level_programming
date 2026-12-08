@@ -10,16 +10,13 @@
  */
 int *array_range(int min, int max)
 {
-	int i, n;
-
-	n = 0;
-
-	n = max - min;
+	int i;
+	int *range;
 
 	if (min > max)
 		return (NULL);
 
-	int *range = malloc((n + 1) * sizeof(int));
+	range = malloc((min - max + 1) * sizeof(int));
 
 	if (range == NULL)
 		return (NULL);
