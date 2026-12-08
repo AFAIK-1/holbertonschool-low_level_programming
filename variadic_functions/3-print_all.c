@@ -2,26 +2,17 @@
 
 void print_char(va_list args)
 {
-	int c;
-
-	c = va_arg(args, int);
-	printf("%c", c);
+	printf("%c", va_arg(args, int));
 }
 
 void print_integer(va_list args)
 {
-	int i;
-
-	i = va_arg(args, int);
-	printf("%i", i);
+	printf("%d", va_arg(args, int));
 }
 
 void print_float(va_list args)
 {
-	double f;
-
-	f = va_arg(args, double);
-	printf("%f", f);
+	printf("%f", va_arg(args, double));
 }
 
 void print_string(va_list args)
@@ -46,6 +37,7 @@ void print_all(const char * const format, ...)
 {
 	va_list args;
 	unsigned int i, j;
+	char *separator = "";
 
 	print_t types[] = {
 		{"c", print_char},
@@ -55,23 +47,19 @@ void print_all(const char * const format, ...)
 		{NULL, NULL}
 	};
 	
-	if (format == NULL)
-		return;
-
 	va_start(args, format);
 
 	i = 0;
-	while (format[i] != '\0')
+	while (format != NULL && format[i] != '\0')
 	{
 		j = 0;
 		while (types[j].type != NULL)
 		{
 			if (format[i] == types[j].type[0])
 			{
+				printf("%s", separator);
 				types[j].f(args);
-				if(format[i + 1] != '\0')
-					printf(", ");
-
+				separator = ", ";
 				break;
 			}
 			j++;
