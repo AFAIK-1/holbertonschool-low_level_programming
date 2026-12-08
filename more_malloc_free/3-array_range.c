@@ -10,7 +10,7 @@
  */
 int *array_range(int min, int max)
 {
-	int i, nn;
+	int i, n;
 
 	n = 0;
 
