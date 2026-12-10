@@ -2,7 +2,7 @@
 
 /**
  * print_list - prints all the elements of list_t
- * @h - pointer to list_t head
+ * @h: pointer to list_t head
  *
  * Return: size_t of list_t, which is num of nodes
  */
