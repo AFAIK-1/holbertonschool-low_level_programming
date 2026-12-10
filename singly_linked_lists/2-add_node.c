@@ -26,7 +26,7 @@ list_t *add_node(list_t **head, const char *str)
 	}
 
 	while (str[len] != '\0')
-        	len++;
+		len++;
 
 	new_node->len = len;
 	new_node->next = *head;
