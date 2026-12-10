@@ -9,7 +9,7 @@
  */
 list_t *add_node_end(list_t **head, const char *str)
 {
-	list_t *new_nodel, *last;
+	list_t *new_node, *last;
 	unsigned int len;
 
 	len = 0;
